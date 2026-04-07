@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-gray-900 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Oswald', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-reddk text-white font-semibold px-6 py-3 rounded-lg shadow-cta transition-all duration-200 hover:scale-105 focus:outline-none focus:ring-4 focus:ring-red-300;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 bg-white hover:bg-gray-50 text-brand-navy font-semibold px-6 py-3 rounded-lg border-2 border-white transition-all duration-200 hover:scale-105 focus:outline-none focus:ring-4 focus:ring-white/30;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-brand-red text-brand-red hover:bg-brand-red hover:text-white font-semibold px-6 py-3 rounded-lg transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-red-200;
+  }
+  .section-title {
+    @apply text-3xl md:text-4xl font-display font-bold text-brand-navy uppercase tracking-wide;
+  }
+  .section-subtitle {
+    @apply text-gray-500 mt-3 text-lg max-w-2xl mx-auto;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-card p-6 transition-shadow duration-200 hover:shadow-lg;
+  }
+  .input-field {
+    @apply w-full rounded-lg border border-gray-300 px-4 py-3 text-gray-900 placeholder-gray-400 focus:border-brand-red focus:ring-2 focus:ring-red-100 outline-none transition-colors;
+  }
+  .badge-napa {
+    @apply inline-flex items-center gap-2 bg-brand-goldlt border border-brand-gold text-brand-gold font-semibold text-sm px-3 py-1.5 rounded-full;
+  }
+}
+
+/* Smooth anchor offset for fixed header */
+section[id] {
+  scroll-margin-top: 80px;
+}
